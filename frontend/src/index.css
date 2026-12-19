@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070b14;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(14, 165, 233, 0.08), transparent),
+      radial-gradient(ellipse 50% 40% at 90% 10%, rgba(16, 185, 129, 0.05), transparent);
+    color: #e2e8f0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0a101d;
+}
+::-webkit-scrollbar-thumb {
+  background: #23324d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33486e;
+}
+
+@keyframes pulseFlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translateX(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(3px);
+  }
+}
+.animate-flow {
+  animation: pulseFlow 1.8s ease-in-out infinite;
+}
